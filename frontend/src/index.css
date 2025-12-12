@@ -1,0 +1,39 @@
+:root {
+  --bg-primary: #0f0f23;
+  --bg-secondary: #1a1a3e;
+  --bg-card: #252550;
+  --accent-primary: #00d4aa;
+  --accent-secondary: #7b68ee;
+  --text-primary: #e8e8f0;
+  --text-secondary: #a0a0b8;
+  --error-color: #ff6b6b;
+  --success-color: #00d4aa;
+  --border-color: #3d3d6b;
+  --input-bg: #1e1e40;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+  background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 50%, #1a0a30 100%);
+  min-height: 100vh;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
